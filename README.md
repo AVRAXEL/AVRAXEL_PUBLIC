@@ -81,7 +81,7 @@ The AVRAXEL Satellite Constellation™ contains the AVRAXEL Satellites™ family
 
 ### Digital Design Systems
 - **Polygon Vector Tracer™** — Interactive Bezier vector path and layer-based cartography tool for tracing, editing, and exporting normalized terrain polygons.
-- 
+
 ### Archival Systems
 - **Evidentiary Vault™** — The sovereign archival and integrity‑preservation system for storing, validating, and safeguarding critical AVRAXEL™ telemetry and identity records.
 
