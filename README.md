@@ -79,6 +79,9 @@ The AVRAXEL Satellite Constellation™ contains the AVRAXEL Satellites™ family
 ### Creator & Identity Analytics Systems
 - **AVRAXEL Creators Hub™** — The sovereign creator‑identity analytics hub — aggregating multi‑platform follower, viewer, engagement, and performance telemetry into a unified, AEID™‑linked creator profile. Built as the professional evolution of the Auxxeon™ Profile Index, it provides hourly‑to‑monthly insights, cross‑platform continuity, and creator‑centric identity analytics within the AVRAXEL™ ecosystem.
 
+### Digital Design Systems
+- **Polygon Vector Tracer™** — Interactive Bezier vector path and layer-based cartography tool for tracing, editing, and exporting normalized terrain polygons.
+- 
 ### Archival Systems
 - **Evidentiary Vault™** — The sovereign archival and integrity‑preservation system for storing, validating, and safeguarding critical AVRAXEL™ telemetry and identity records.
 
